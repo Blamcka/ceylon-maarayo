@@ -1,9 +1,9 @@
 {
  "name": "Ceylon Maarayo",
- "short_name": "Ceylon මාරයෝ",
+ "short_name": "Ceylon Maarayo",
  "description": "A Sri Lankan platformer adventure by BLK Gang",
- "start_url": "./index.html",
- "scope": "./",
+ "start_url": "/ceylon-maarayo/index.html",
+ "scope": "/ceylon-maarayo/",
  "display": "fullscreen",
  "orientation": "landscape",
  "background_color": "#000000",
@@ -29,5 +29,11 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "/ceylon-maarayo/",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "prefer_related_applications": false
 }
