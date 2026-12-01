@@ -29,6 +29,7 @@ jobs:
           npx cap sync android
       - name: Landscape, fullscreen and icon
         run: |
+          sudo apt-get update -y && sudo apt-get install -y imagemagick
           M=android/app/src/main/AndroidManifest.xml
           sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' $M
           python3 - <<'PY'
